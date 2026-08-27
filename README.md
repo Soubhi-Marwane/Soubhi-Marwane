@@ -25,8 +25,6 @@ Breaking it into pieces. Mastering each one. Pushing daily.
 If you code, break things, or have ideas—hit me up.  
 Working together > working alone.
 
-📫 **Reach out:** [Your Email] · [Your LinkedIn]
-
 ---
 
 > *"Discipline over motivation."*
