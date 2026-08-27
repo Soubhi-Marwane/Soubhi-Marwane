@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Marwane Soubhi
 
-<!--
-**Soubhi-Marwane/Soubhi-Marwane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`19 · CS Student · Morocco`**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Building a large-scale Python project from scratch.  
+Breaking it into pieces. Mastering each one. Pushing daily.
+
+📚 **Currently learning:** Python · Networking · Databases · Automation
+
+---
+
+### 🏋️ Beyond the code
+
+- Gym
+- Books
+- Chess
+- Cybersecurity & Ethical Hacking
+
+---
+
+### 🤝 Let's build together
+
+If you code, break things, or have ideas—hit me up.  
+Working together > working alone.
+
+📫 **Reach out:** [Your Email] · [Your LinkedIn]
+
+---
+
+> *"Discipline over motivation."*
